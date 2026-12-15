@@ -7,7 +7,7 @@ revision: B
 effective_date: 2023-11-01
 source_url: https://www.faa.gov/training_testing/testing/acs
 pdf_url: https://www.faa.gov/training_testing/testing/acs/commercial_airplane_acs_7.pdf
-last_checked: '2026-09-16'
+last_checked: '2026-12-15'
 tags:
 - acs
 - task-selection
@@ -27,6 +27,6 @@ notes: |-
   Supersedes FAA-S-ACS-7A. Non-regulatory appendix material moved to
   FAA-G-ACS-2 (Companion Guide) at revision C.
 http:
-  etag: ''
-  last_modified: Fri, 29 Mar 2024 15:43:38 GMT
+  etag: '"51fef0cc41a53b9352f4e1775ef56fb07af0cd6212bf3f7299455f552f7ca09b"'
+  last_modified: Fri, 29 Mar 2024 15:43:44 GMT
   content_length: '982710'

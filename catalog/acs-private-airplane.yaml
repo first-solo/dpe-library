@@ -7,7 +7,7 @@ revision: C
 effective_date: 2023-11-01
 source_url: https://www.faa.gov/training_testing/testing/acs
 pdf_url: https://www.faa.gov/training_testing/testing/acs/private_airplane_acs_6.pdf
-last_checked: '2026-09-17'
+last_checked: '2026-12-15'
 tags:
 - acs
 - task-selection
@@ -27,6 +27,6 @@ notes: |-
   Supersedes FAA-S-ACS-6B. Non-regulatory appendix material moved to
   FAA-G-ACS-2 (Companion Guide) at revision C.
 http:
-  etag: ''
-  last_modified: Fri, 29 Mar 2024 15:44:59 GMT
+  etag: '"e23ebec811684bbb3b3caba1c1e1e9ee2232b0503820557ae65d9ed830e95a2f"'
+  last_modified: Fri, 29 Mar 2024 15:45:15 GMT
   content_length: '716798'
